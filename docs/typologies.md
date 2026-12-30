@@ -461,7 +461,7 @@ First round, 30 genes:
 
 | Scale | Genes |
 |---|---|
-| Site, water | river branching (Horton 3-5), Murray's law at drain joins, meanders (10-14 widths, radius 2-3), wetland share (5-10%), forest floor / sponge (70% of the year's rain held), ponds in series (beaver; kere, ahar-pyne), riparian band (15-45 m), mangrove belt (100-500 m) |
+| Site, water | river branching (Horton 3-5), Murray's law at drain joins, meanders (10-14 widths, radius 2-3), wetland share (5-10%, assumed: its sources don't support it), forest floor / sponge (70% of the year's rain held), ponds in series (beaver; kere, ahar-pyne), riparian band (15-45 m), mangrove belt (100-500 m) |
 | Site, heat and green | canopy share (~40%), forest edge (30-60 m; cool parks 60-120 m across), forest layers (3-5 height bands), wildlife corridors, 3-30-300, fractal skyline (D 1.3-1.5), water in view |
 | Building | termite breathing (day-night swing), burrow openings at two heights, cactus ribs (+54% area), elephant skin (water-holding texture), silver ant (reflect and radiate), leaf size by climate (Wright 2017), stomata (openings that close), weaver nest (rooms buried in buffer), penguin huddle (shared walls in the cold), tree shade (60-90% of sun stopped), phyllotaxis (turned floors), fog nets (2-5 L/m2/day), tree-like columns, water-lily ribs, prospect and refuge |
 

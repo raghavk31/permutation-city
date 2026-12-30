@@ -86,7 +86,7 @@ const DRAW: Record<string, Draw> = {
     const th: Thing[] = [];
     for (let i = 0; i < 10; i++) for (const j of [0, 1, 6, 7]) th.push({ x: i * 10 + 2, y: j * 10 + 2, z: 6 + Math.abs(j + 0.5 - 4) * 1.6 + i * 0.3, w: 6, d: 6, h: 4 + ((i * 7 + j) % 4) * 2.5, floors: true });
     s.things(th);
-    s.label([30, 40, 8], "5 to 10% kept wet, in the low ground", { dx: -10, dy: -40 });
+    s.label([30, 40, 8], "wetland, in the low ground", { dx: -10, dy: -40 });
     void W; void D;
   },
   "forest-soil": (s) => {

@@ -4,9 +4,8 @@
 // come with the site scale (B7).
 //
 // Genes (precedent.ts genes 14-18, all 0..1):
-//   14 water      share of the plot kept as pond or wetland, 0 to WATER_MAX (wetland share:
-//                 5-10% of a catchment, placed low; on a flat plot, where the open ground is
-//                 widest, then farthest from the street)
+//   14 water      share of the plot kept as pond or wetland, 0 to WATER_MAX (assumed; on a
+//                 flat plot, where the open ground is widest, then farthest from the street)
 //   15 canopy     share of the open ground under tree canopy, 0 to CANOPY_MAX (canopy share,
 //                 about 40% at block scale; tree shade, 60-90% of the sun stopped); trees go
 //                 nearest the buildings, courts first, where they shade walls and yards

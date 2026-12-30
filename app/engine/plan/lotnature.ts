@@ -9,9 +9,10 @@
 // is left over takes nature by the place's climate challenges (typology/challenges.ts):
 //
 //   ponds     a wetland of WETLAND (5-10%, more where rain or monsoon matter) of the ground
-//             that drains through the lot (typology/nature.ts wetland share: 5-10% of a
-//             catchment, placed low), on spare ground only. The sewage plant's open ground is
-//             all wetland (treatment wetland)
+//             that drains through the lot, or of the lot where that is more, on spare
+//             ground only. The range is a starting assumption: its sources don't support it
+//             (typology/nature.ts wetland share), and no local runoff was checked. The
+//             sewage plant's open ground is all wetland (treatment wetland)
 //   trees     CANOPY_MAX of the dry open ground and the gardens, scaled up where heat matters
 //   roofs     planted, GREEN_MAX at most, where rain or heat matters
 //
@@ -53,7 +54,7 @@ export const OPEN_NEED: Record<ProgrammeKey, OpenNeed> = {
   waste: { kind: "yard", share: () => 0.3, source: "waste yard: working yard for sorting and compost windrows (assumed)" },
 };
 
-export const WETLAND: [number, number] = [0.05, 0.1];   // share of the catchment (typology/nature.ts wetland_share)
+export const WETLAND: [number, number] = [0.05, 0.1];   // share of the ground draining to the lot (assumed)
 export const CANOPY_MAX = 0.6;                           // of open ground, as on one plot (plotnature.ts)
 export const GREEN_MAX = 0.5;                            // of roofs: the rest stairs, tanks, terraces, solar (assumed)
 /** Rain a planted roof and a tree's ground hold beyond bare roof and bare ground (m of water):
