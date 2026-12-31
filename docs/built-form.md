@@ -496,8 +496,8 @@ widths to within a cell.
 **Then nature, by the climate's challenges, on what is left.** No genes: nothing in the site's
 scores charges for a pond, a tree or a planted roof, so a gene would run to its top.
 
-- *Ponds*: 5-10% (more where rain or monsoon matter) of the ground whose rain reaches the lot
-  first (each cell counts for the first lot down its flow path; rain reaching a park or water
+- *Ponds*: 5-10% (a starting assumption, not checked against local runoff; more where rain or
+  monsoon matter) of the ground whose rain reaches the lot first (each cell counts for the first lot down its flow path; rain reaching a park or water
   first is held there), never on the programme's pieces. A sewage plant's open ground is all
   wetland.
 - *Trees*: 30-60% (more where heat matters) of the dry open ground, and of a garden; not on a

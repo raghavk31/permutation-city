@@ -361,6 +361,7 @@
               <div><i style="--c: {P.t.green.light}"></i><span>open ground the programme needs</span></div>
               <div><i style="--c: {P.t.water.storage}"></i><span>ponds, {pctOf(nat.pond)} of the lots' land</span></div>
               <div><i style="--c: {P.t.green.proposed}"></i><span>under trees, {pctOf(nat.trees)}</span></div>
+              <span class="wb-quiet">Pond sizes start from an assumption: 5 to 10% of the ground whose rain reaches the lot, or of the lot if that is larger. Not checked against local runoff or storage needs.</span>
               <span class="wb-quiet" title="The share of the open ground each programme needs that it has. Gardens and playgrounds: Mumbai DCPR 2034 Reg. 27, in pieces at least 7.5 m across and 125 m². Playfields: URDPFI Table 8.48, at least 18 x 36 m. Smaller pieces don't count.">open ground needed, share had: {nat.programmes.filter((p) => p.need > 0).map((p) => `${E.PROGRAMME_LABELS[p.programme].toLowerCase()} ${pctOf(p.met)}`).join(", ")}</span>
               <span class="wb-quiet" title="Rain a 75 mm storm leaves on the lots (ponds, planted roofs, ground under trees) and the share of their open ground under trees or water, averaged">roofs planted {pctOf(nat.green)}; climate work {pctOf(nat.climate)}</span>
             {:else}
